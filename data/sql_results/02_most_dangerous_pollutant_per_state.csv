@@ -1,0 +1,31 @@
+state,pollutant_id,avg_level
+Himachal Pradesh,OZONE,228.0
+Delhi,PM10,194.6
+Uttar_Pradesh,PM10,155.28
+Uttarakhand,OZONE,146.5
+Haryana,PM2.5,144.15
+Odisha,PM10,127.0
+Rajasthan,PM10,125.62
+Jharkhand,PM10,116.5
+Meghalaya,PM10,113.0
+Punjab,PM10,109.63
+Madhya Pradesh,PM10,108.96
+Bihar,PM10,95.68
+Tripura,PM10,95.0
+TamilNadu,PM10,94.5
+Gujarat,PM10,91.29
+Chandigarh,PM10,81.0
+Chhattisgarh,PM10,78.8
+Telangana,PM10,76.91
+Assam,PM10,76.0
+Arunachal_Pradesh,PM10,67.0
+Andhra_Pradesh,PM10,66.4
+West_Bengal,PM10,61.0
+Mizoram,PM10,59.0
+Maharashtra,PM10,55.65
+Kerala,PM10,46.75
+Karnataka,PM10,46.56
+Jammu_and_Kashmir,PM10,46.5
+Puducherry,OZONE,41.0
+Nagaland,SO2,40.0
+Sikkim,PM2.5,39.0

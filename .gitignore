@@ -1,0 +1,11 @@
+.env
+__pycache__/
+.ipynb_checkpoints/
+.streamlit/secrets.toml
+*.pyc
+*.pyo
+*.pyd
+.venv/
+venv/
+.matplotlib/
+aqi_database.db-journal
